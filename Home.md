@@ -13,7 +13,7 @@ Editor is an unofficial plugin editor for [Endless Sky](https://github.com/endle
 - Systems
 - Planets
 
-It also includes a map editor and a system editor.
+It also includes a [map editor](https://github.com/quyykk/editor/wiki/Map-Editor) and a system editor.
 
 # Getting Started
 
