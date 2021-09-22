@@ -19,7 +19,7 @@ It also includes a [map editor](https://github.com/quyykk/editor/wiki/Map-Editor
 
 You can download the latest version [here](https://github.com/quyykk/editor/releases) (click on "Assets"). The editor is based on ES continuous and is available on Windows, macOS and Linux.
 
-The editor can only manipulate plugins, not game source files. So, if you want to save your changes you'll need to create a new plugin (File -> New plugin) or you can open an existing one (File -> Open plugin). Any changes you make before opening a plugin will be lost so be sure to always open a plugin first. If you want to save your plugin to disk, you can click on "File -> Save All". This happens automatically if you close the editor too.
+The editor can only manipulate plugins, not game source files. So, if you want to save your changes you'll need to create a new plugin (File -> New plugin) or you can open an existing one (File -> Open plugin). If you want to save your plugin to disk, you can click on "File -> Save All". This happens automatically if you close the editor too.
 
 The editor considers the current save and any events done, but does not overwrite the loaded save file in any way.
 
