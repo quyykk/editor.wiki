@@ -1,5 +1,3 @@
-# Map Editor
-
 The map editor can be opened under "Tools -> Open Map Editor" and it opens automatically if you open the system editor (Editors -> System Editor).
 
 Every system is displayed and the color used is the government of the system.
