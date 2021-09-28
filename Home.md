@@ -10,6 +10,7 @@ Editor is an unofficial plugin editor for [Endless Sky](https://github.com/endle
 - Outfitters
 - Ships
 - Shipyards
+- Galaxies
 - Systems
 - Planets
 
